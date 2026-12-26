@@ -1,0 +1,543 @@
+{
+  "checks": [
+    {
+      "name": "PHP syntax: admin.php",
+      "passed": true
+    },
+    {
+      "name": "PHP syntax: auth.php",
+      "passed": true
+    },
+    {
+      "name": "PHP syntax: claims.php",
+      "passed": true
+    },
+    {
+      "name": "PHP syntax: common.php",
+      "passed": true
+    },
+    {
+      "name": "PHP syntax: config.php",
+      "passed": true
+    },
+    {
+      "name": "PHP syntax: reports.php",
+      "passed": true
+    },
+    {
+      "name": "PHP syntax: summary.php",
+      "passed": true
+    },
+    {
+      "name": "JavaScript syntax",
+      "passed": true
+    },
+    {
+      "name": "Imported 01_schema.sql",
+      "passed": true
+    },
+    {
+      "name": "Imported 02_demo_data.sql",
+      "passed": true
+    },
+    {
+      "name": "11 tables",
+      "passed": true
+    },
+    {
+      "name": "51 columns",
+      "passed": true
+    },
+    {
+      "name": "14 foreign keys",
+      "passed": true
+    },
+    {
+      "name": "auth: HTTP 200 (received 200: ok)",
+      "passed": true
+    },
+    {
+      "name": "reports: HTTP 401 (received 401: Please sign in to continue.)",
+      "passed": true
+    },
+    {
+      "name": "auth: HTTP 403 (received 403: Session expired. Refresh the page and try again.)",
+      "passed": true
+    },
+    {
+      "name": "auth: HTTP 401 (received 401: Email or password is incorrect.)",
+      "passed": true
+    },
+    {
+      "name": "auth: HTTP 200 (received 200: ok)",
+      "passed": true
+    },
+    {
+      "name": "auth: HTTP 200 (received 200: ok)",
+      "passed": true
+    },
+    {
+      "name": "auth: HTTP 200 (received 200: ok)",
+      "passed": true
+    },
+    {
+      "name": "auth: HTTP 200 (received 200: ok)",
+      "passed": true
+    },
+    {
+      "name": "auth: HTTP 200 (received 200: ok)",
+      "passed": true
+    },
+    {
+      "name": "Student login",
+      "passed": true
+    },
+    {
+      "name": "auth: HTTP 200 (received 200: ok)",
+      "passed": true
+    },
+    {
+      "name": "auth: HTTP 200 (received 200: ok)",
+      "passed": true
+    },
+    {
+      "name": "auth: HTTP 200 (received 200: ok)",
+      "passed": true
+    },
+    {
+      "name": "Admin login",
+      "passed": true
+    },
+    {
+      "name": "admin: HTTP 403 (received 403: You do not have permission for this action.)",
+      "passed": true
+    },
+    {
+      "name": "summary?view=dashboard: HTTP 403 (received 403: You do not have permission for this action.)",
+      "passed": true
+    },
+    {
+      "name": "auth: HTTP 200 (received 200: ok)",
+      "passed": true
+    },
+    {
+      "name": "auth: HTTP 200 (received 200: ok)",
+      "passed": true
+    },
+    {
+      "name": "auth: HTTP 200 (received 200: ok)",
+      "passed": true
+    },
+    {
+      "name": "Registration ignores browser-supplied admin role",
+      "passed": true
+    },
+    {
+      "name": "Exactly one subtype for new student",
+      "passed": true
+    },
+    {
+      "name": "auth: HTTP 200 (received 200: ok)",
+      "passed": true
+    },
+    {
+      "name": "auth: HTTP 409 (received 409: That record already exists. Check your email or student number.)",
+      "passed": true
+    },
+    {
+      "name": "reports?type=FOUND&category=Book: HTTP 200 (received 200: ok)",
+      "passed": true
+    },
+    {
+      "name": "Filter found book reports",
+      "passed": true
+    },
+    {
+      "name": "reports?q=scratch: HTTP 200 (received 200: ok)",
+      "passed": true
+    },
+    {
+      "name": "Search descriptions",
+      "passed": true
+    },
+    {
+      "name": "reports?q=%27%20OR%201%3D1%20--: HTTP 200 (received 200: ok)",
+      "passed": true
+    },
+    {
+      "name": "SQL injection stays text",
+      "passed": true
+    },
+    {
+      "name": "reports?id=104: HTTP 200 (received 200: ok)",
+      "passed": true
+    },
+    {
+      "name": "Public detail excludes ownership evidence",
+      "passed": true
+    },
+    {
+      "name": "reports?match_id=202: HTTP 200 (received 200: ok)",
+      "passed": true
+    },
+    {
+      "name": "Matching score",
+      "passed": true
+    },
+    {
+      "name": "reports?match_id=202: HTTP 404 (received 404: Select one of your own lost reports.)",
+      "passed": true
+    },
+    {
+      "name": "reports: HTTP 200 (received 200: ok)",
+      "passed": true
+    },
+    {
+      "name": "reports?id=204: HTTP 200 (received 200: ok)",
+      "passed": true
+    },
+    {
+      "name": "Text retained for safe frontend escaping",
+      "passed": true
+    },
+    {
+      "name": "Found report subtype only",
+      "passed": true
+    },
+    {
+      "name": "reports?id=204: HTTP 200 (received 200: ok)",
+      "passed": true
+    },
+    {
+      "name": "reports: HTTP 403 (received 403: You may only manage your own reports.)",
+      "passed": true
+    },
+    {
+      "name": "reports: HTTP 403 (received 403: You do not have permission for this action.)",
+      "passed": true
+    },
+    {
+      "name": "reports: HTTP 200 (received 200: ok)",
+      "passed": true
+    },
+    {
+      "name": "reports?id=204: HTTP 200 (received 200: ok)",
+      "passed": true
+    },
+    {
+      "name": "Edit preserves original clock",
+      "passed": true
+    },
+    {
+      "name": "reports: HTTP 422 (received 422: Choose a valid event time that is not in the future.)",
+      "passed": true
+    },
+    {
+      "name": "reports: HTTP 200 (received 200: ok)",
+      "passed": true
+    },
+    {
+      "name": "reports?id=204: HTTP 200 (received 200: ok)",
+      "passed": true
+    },
+    {
+      "name": "Close retains report",
+      "passed": true
+    },
+    {
+      "name": "reports: HTTP 422 (received 422: Only open reports can be edited or closed.)",
+      "passed": true
+    },
+    {
+      "name": "reports: HTTP 200 (received 200: ok)",
+      "passed": true
+    },
+    {
+      "name": "Lost report subtype",
+      "passed": true
+    },
+    {
+      "name": "claims: HTTP 422 (received 422: You cannot claim an item you reported as found.)",
+      "passed": true
+    },
+    {
+      "name": "claims: HTTP 200 (received 200: ok)",
+      "passed": true
+    },
+    {
+      "name": "claims: HTTP 422 (received 422: This item already has an approved claim, or you already have a pending claim.)",
+      "passed": true
+    },
+    {
+      "name": "claims: HTTP 200 (received 200: ok)",
+      "passed": true
+    },
+    {
+      "name": "claims?id=503: HTTP 200 (received 200: ok)",
+      "passed": true
+    },
+    {
+      "name": "Student cannot read another claim",
+      "passed": true
+    },
+    {
+      "name": "admin: HTTP 422 (received 422: Approve the claim before recording a handover.)",
+      "passed": true
+    },
+    {
+      "name": "summary?view=rewards: HTTP 200 (received 200: ok)",
+      "passed": true
+    },
+    {
+      "name": "admin: HTTP 200 (received 200: ok)",
+      "passed": true
+    },
+    {
+      "name": "summary?view=rewards: HTTP 200 (received 200: ok)",
+      "passed": true
+    },
+    {
+      "name": "Approval gives no points",
+      "passed": true
+    },
+    {
+      "name": "admin: HTTP 422 (received 422: Another claim is already approved for this item.)",
+      "passed": true
+    },
+    {
+      "name": "admin: HTTP 422 (received 422: Donation requires MORE THAN 14 days from report submission.)",
+      "passed": true
+    },
+    {
+      "name": "admin: HTTP 422 (received 422: Confirm that the verified owner has physically received the item.)",
+      "passed": true
+    },
+    {
+      "name": "admin: HTTP 200 (received 200: ok)",
+      "passed": true
+    },
+    {
+      "name": "Timely return exactly 10 points",
+      "passed": true
+    },
+    {
+      "name": "summary?view=rewards: HTTP 200 (received 200: ok)",
+      "passed": true
+    },
+    {
+      "name": "Finder score increments once",
+      "passed": true
+    },
+    {
+      "name": "summary?view=rewards: HTTP 200 (received 200: ok)",
+      "passed": true
+    },
+    {
+      "name": "Claimant gets no finder reward",
+      "passed": true
+    },
+    {
+      "name": "reports?id=105: HTTP 200 (received 200: ok)",
+      "passed": true
+    },
+    {
+      "name": "Report returned",
+      "passed": true
+    },
+    {
+      "name": "claims?id=503: HTTP 200 (received 200: ok)",
+      "passed": true
+    },
+    {
+      "name": "Claim fulfilled",
+      "passed": true
+    },
+    {
+      "name": "claims?id=504: HTTP 200 (received 200: ok)",
+      "passed": true
+    },
+    {
+      "name": "Competing claim resolved with retained review",
+      "passed": true
+    },
+    {
+      "name": "admin: HTTP 422 (received 422: This report already has a completed outcome or has been closed.)",
+      "passed": true
+    },
+    {
+      "name": "claims: HTTP 200 (received 200: ok)",
+      "passed": true
+    },
+    {
+      "name": "admin: HTTP 200 (received 200: ok)",
+      "passed": true
+    },
+    {
+      "name": "admin: HTTP 422 (received 422: Resolve pending claims first. An approved claim awaiting handover blocks donation.)",
+      "passed": true
+    },
+    {
+      "name": "admin: HTTP 200 (received 200: ok)",
+      "passed": true
+    },
+    {
+      "name": "summary?view=rewards: HTTP 200 (received 200: ok)",
+      "passed": true
+    },
+    {
+      "name": "Late return zero points",
+      "passed": true
+    },
+    {
+      "name": "admin: HTTP 422 (received 422: Donation requires MORE THAN 14 days from report submission.)",
+      "passed": true
+    },
+    {
+      "name": "admin: HTTP 422 (received 422: Resolve pending claims first. An approved claim awaiting handover blocks donation.)",
+      "passed": true
+    },
+    {
+      "name": "admin: HTTP 422 (received 422: Confirm that the physical item is available.)",
+      "passed": true
+    },
+    {
+      "name": "summary?view=rewards: HTTP 200 (received 200: ok)",
+      "passed": true
+    },
+    {
+      "name": "admin: HTTP 200 (received 200: ok)",
+      "passed": true
+    },
+    {
+      "name": "reports?id=102: HTTP 200 (received 200: ok)",
+      "passed": true
+    },
+    {
+      "name": "Donation changes report status",
+      "passed": true
+    },
+    {
+      "name": "summary?view=rewards: HTTP 200 (received 200: ok)",
+      "passed": true
+    },
+    {
+      "name": "Donation gives zero points",
+      "passed": true
+    },
+    {
+      "name": "admin: HTTP 422 (received 422: Only open found items may be donated.)",
+      "passed": true
+    },
+    {
+      "name": "claims: HTTP 422 (received 422: This found item is not available for a claim.)",
+      "passed": true
+    },
+    {
+      "name": "admin: HTTP 200 (received 200: ok)",
+      "passed": true
+    },
+    {
+      "name": "admin: HTTP 200 (received 200: ok)",
+      "passed": true
+    },
+    {
+      "name": "claims?id=501: HTTP 200 (received 200: ok)",
+      "passed": true
+    },
+    {
+      "name": "Rejected claim unblocks donation; history retained",
+      "passed": true
+    },
+    {
+      "name": "admin: HTTP 200 (received 200: ok)",
+      "passed": true
+    },
+    {
+      "name": "admin: HTTP 200 (received 200: ok)",
+      "passed": true
+    },
+    {
+      "name": "Completed donation history",
+      "passed": true
+    },
+    {
+      "name": "summary?view=dashboard: HTTP 200 (received 200: ok)",
+      "passed": true
+    },
+    {
+      "name": "Dashboard uses actual return count",
+      "passed": true
+    },
+    {
+      "name": "Dashboard uses actual donation count",
+      "passed": true
+    },
+    {
+      "name": "admin?view=activity: HTTP 200 (received 200: ok)",
+      "passed": true
+    },
+    {
+      "name": "Audit records actor and action",
+      "passed": true
+    },
+    {
+      "name": "summary?view=statistics&from=2020-01-01&to=2099-12-31: HTTP 200 (received 200: ok)",
+      "passed": true
+    },
+    {
+      "name": "Statistics grouped totals match reports",
+      "passed": true
+    },
+    {
+      "name": "summary?view=statistics&from=2026-12-20&to=2026-12-01: HTTP 422 (received 422: The start date must come before the end date.)",
+      "passed": true
+    },
+    {
+      "name": "summary?view=rewards: HTTP 200 (received 200: ok)",
+      "passed": true
+    },
+    {
+      "name": "Exact 14-day handover is rewarded",
+      "passed": true
+    },
+    {
+      "name": "summary?view=rewards: HTTP 200 (received 200: ok)",
+      "passed": true
+    },
+    {
+      "name": "One second after deadline earns zero",
+      "passed": true
+    },
+    {
+      "name": "Donation eligibility is strictly greater than 14 days",
+      "passed": true
+    },
+    {
+      "name": "No doubled owner handovers",
+      "passed": true
+    },
+    {
+      "name": "No return plus donation",
+      "passed": true
+    },
+    {
+      "name": "Zero orphan or overlapping User subtypes",
+      "passed": true
+    },
+    {
+      "name": "Zero orphan or overlapping Report subtypes",
+      "passed": true
+    },
+    {
+      "name": "auth: HTTP 200 (received 200: ok)",
+      "passed": true
+    },
+    {
+      "name": "reports: HTTP 401 (received 401: Please sign in to continue.)",
+      "passed": true
+    }
+  ],
+  "passed": 134,
+  "failed": 0,
+  "checked_at_utc": "2026-12-12T16:54:15.152504+00:00"
+}
